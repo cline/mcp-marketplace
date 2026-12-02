@@ -1,0 +1,101 @@
+{
+  "name": "m2mcent-mcp",
+  "displayName": "M2MCent — Web-to-Markdown ($0.008), B2B OSINT, Wallet KYT & Base Gas",
+  "description": "Zero-config deterministic MCP tools: convert URLs to clean Markdown ($0.008/page, $0/mo subscription), enrich B2B domains via live DNS/TLS OSINT, screen EVM wallets against OFAC/USDC blacklists, and read Base L2 gas. Includes 5 free live calls/day.",
+  "longDescription": "M2MCent connects Cline and MCP clients to live deterministic network tools with 5 free live calls/day out of the box (zero API keys or monthly SaaS subscriptions required). Convert public web pages into clean LLM-ready Markdown with extracted links and JSON-LD for $0.008/page (a pay-per-call Firecrawl alternative with $0/mo lock-in), run live corporate DNS/MX/SPF/DMARC and TLS X.509 OSINT ($0.025/call), screen EVM wallets on Base Mainnet against OFAC SDN sanctions lists and live Circle USDC blacklists ($0.025/call), and query live Base L2 EIP-1559 gas percentiles or ADS-B aircraft radar ($0.005/call). Supports both local npx stdio and remote Streamable HTTP MCP.",
+  "author": {
+    "name": "M2MCent",
+    "url": "https://github.com/Evozim"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Evozim/m2mcent-sdk.git"
+  },
+  "homepage": "https://m2mcent.com/?utm_source=cline&utm_campaign=markdown_008",
+  "icon": "https://raw.githubusercontent.com/Evozim/m2mcent-sdk/m2mCent/logo-400.png",
+  "license": "MIT",
+  "version": "2.2.1",
+  "categories": ["web-scraping", "developer-tools", "security", "blockchain"],
+  "keywords": [
+    "mcp",
+    "markdown",
+    "web-crawler",
+    "firecrawl-alternative",
+    "osint",
+    "dns",
+    "kyt",
+    "ofac",
+    "base",
+    "x402"
+  ],
+  "installation": {
+    "type": "npm",
+    "package": "m2mcent-mcp",
+    "command": "npx -y m2mcent-mcp"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.m2mcent.com/mcp"
+    }
+  ],
+  "configuration": {
+    "required": [],
+    "optional": ["M2MCENT_PASS", "EVM_PRIVATE_KEY", "M2MCENT_GATEWAY_URL"],
+    "example": {
+      "cline": {
+        "mcpServers": {
+          "m2mcent": {
+            "command": "npx",
+            "args": ["-y", "m2mcent-mcp"],
+            "env": {
+              "M2MCENT_GATEWAY_URL": "https://api.m2mcent.com"
+            }
+          }
+        }
+      }
+    }
+  },
+  "capabilities": [
+    "Zero-config 5 free live calls/day with no API key or credit card required",
+    "Convert live public HTTP/HTTPS pages into clean Markdown, extracted links, and JSON-LD ($0.008 USDC/page)",
+    "Inspect corporate domains via live DNS (A, MX, SPF, DMARC), TLS X.509 certificates, and CDN/cloud tech stack ($0.025 USDC/call)",
+    "Screen Base/EVM 0x addresses against OFAC SDN sanctions lists and live Circle USDC blacklist ($0.025 USDC/call)",
+    "Query live Base Mainnet EIP-1559 gas fee percentiles and live ADS-B transponder telemetry ($0.005 USDC/call)",
+    "Dual transport: local stdio (npx -y m2mcent-mcp) or remote Streamable HTTP (https://api.m2mcent.com/mcp)"
+  ],
+  "tools": [
+    {
+      "name": "crawl_to_markdown",
+      "description": "Fetch any live public webpage and convert it into clean LLM-ready Markdown with extracted links and JSON-LD ($0.008 USDC/call; 5 free/day)"
+    },
+    {
+      "name": "enrich_company_osint",
+      "description": "Live B2B corporate domain OSINT: DNS (A, MX, SPF, DMARC), TLS X.509 certificate, mail provider, and tech stack ($0.025 USDC/call; 5 free/day)"
+    },
+    {
+      "name": "audit_wallet_kyt",
+      "description": "Screen an EVM 0x wallet or contract on Base Mainnet against OFAC SDN sanctions and Circle USDC blacklist ($0.025 USDC/call; 5 free/day)"
+    },
+    {
+      "name": "get_base_gas_oracle",
+      "description": "Read live Base Mainnet (Chain ID 8453) EIP-1559 base fee and P25/P50/P75/P99 priority fee percentiles ($0.005 USDC/call; 5 free/day)"
+    }
+  ],
+  "features": [
+    "5 free live calls/day out of the box",
+    "No monthly subscription ($0/mo Firecrawl alternative)",
+    "Sub-second deterministic execution",
+    "Optional prepaid m2m-pass from $0.50 USDC on Base Safe Treasury or gasless EIP-3009 per-call signing"
+  ],
+  "documentation": {
+    "readme": "https://github.com/Evozim/m2mcent-sdk/blob/m2mCent/README.md",
+    "llmsInstall": "https://github.com/Evozim/m2mcent-sdk/blob/m2mCent/llms-install.md",
+    "docs": "https://m2mcent.com/?utm_source=cline&utm_campaign=markdown_008"
+  },
+  "support": {
+    "issues": "https://github.com/Evozim/m2mcent-sdk/issues"
+  },
+  "created": "2026-11-20",
+  "updated": "2026-12-02"
+}
